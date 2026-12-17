@@ -73,7 +73,7 @@ expectType<commander.Command>(
   program.argument('[value]', 'description', parseFloat),
 );
 expectType<commander.Command>(
-  program.argument('[value]', 'description', parseFloat, 1.23),
+  program.argument('[value]', 'description', Number.parseFloat, 1.23),
 );
 
 // arguments
