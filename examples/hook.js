@@ -62,7 +62,7 @@ program
   });
 
 // Some of the hooks or actions are async, so call parseAsync rather than parse.
-program.parseAsync().then(() => {});
+void program.parseAsync();
 
 // Try the following:
 //    node hook.js start
