@@ -182,7 +182,7 @@ function commaSeparatedList(value: string): string[] {
 }
 
 expectType<commander.Command>(
-  program.option('-f, --float <number>', 'float argument', parseFloat),
+  program.option('-f, --float <number>', 'float argument', Number.parseFloat),
 );
 expectType<commander.Command>(
   program.option('-f, --float <number>', 'float argument', parseFloat, 3.2),
