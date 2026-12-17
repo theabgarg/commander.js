@@ -55,7 +55,7 @@ program
   .action(async (script, options) => {
     if (options.delay) {
       await new Promise((resolve) =>
-        setTimeout(resolve, parseInt(options.delay) * 1000),
+        setTimeout(resolve, Number.parseInt(options.delay) * 1000),
       );
     }
     console.log(`Starting ${script} on port ${options.port}`);
