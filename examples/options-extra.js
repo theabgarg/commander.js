@@ -26,7 +26,7 @@ program
   .addOption(
     new Option('--donate [amount]', 'optional donation in dollars')
       .preset('20')
-      .argParser(parseFloat),
+      .argParser(Number.parseFloat),
   )
   .addOption(
     new Option('--disable-server', 'disables the server').conflicts('port'),
